@@ -1,0 +1,322 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+  
+
+  .gallery {
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  
+
+  .background {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+  }
+  
+
+  .frame1,
+  .frame2,
+  .frame3,
+  .frame4,
+  .frame5 {
+    position: absolute;
+    display: block;
+    height: auto;
+    border: none;
+    padding: 0;
+    background: transparent;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease;
+  }
+  
+
+  .frame1 img,
+  .frame2 img,
+  .frame3 img,
+  .frame4 img,
+  .frame5 img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  
+ 
+  .frame1 {
+    left: 3.7%;
+    top: 32.5%;
+    width: 27.5%;
+    z-index: 3;
+  }
+  
+
+  
+  .frame2 {
+    left: 36.5%;
+    top: 18%;
+    width: 27.5%;
+    z-index: 2;
+  }
+  
+
+  .frame3 {
+    left: 36.5%;
+    top: 32.5%;
+    width: 27.5%;
+    z-index: 3;
+  }
+  
+  
+
+  .frame4 {
+    left: 36.3%;
+    top: 46.5%;
+    width: 27.8%;
+    z-index: 4;
+  }
+  
+
+  .frame5 {
+    left: 68.8%;
+    top: 31.5%;
+    width: 27.5%;
+    z-index: 3;
+  }
+  
+
+  .frame1:hover,
+  .frame2:hover,
+  .frame3:hover,
+  .frame4:hover,
+  .frame5:hover {
+    z-index: 100;
+    cursor: pointer;
+  }
+  
+
+
+
+body.page1 {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow-x: hidden;
+}
+
+@media screen and (min-aspect-ratio: 1/1) {
+
+    body.page1 {
+        background-image: url("./image1.png");
+        background-size: 100% auto;
+        background-position: center top;
+        background-repeat: repeat-y;
+    }
+
+}
+
+@media screen and (max-aspect-ratio: 1/1) {
+
+    body.page1 {
+        background-image: url("./page11.png");
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+    }
+
+}
+
+
+
+
+
+.page2 {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+
+@media (orientation: landscape) {
+    .page2 {
+        background-image: url("./image2.png");
+        background-repeat: repeat;
+        background-size: 100% auto;
+        background-position: center top;
+        background-attachment: scroll;
+    }
+}
+
+
+@media (orientation: portrait) {
+    .page2 {
+        background-image:
+            url("./page22.png"),
+            url("./page23.png");
+
+        background-repeat:
+            no-repeat,
+            no-repeat;
+
+        background-size:
+            100% auto,
+            100% auto;
+
+        background-position:
+            center top,
+            center 133vw;
+
+        min-height: 266vw;
+        background-attachment: scroll;
+    }
+}
+
+
+
+
+body.page3 {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image:
+        url("./image3.png"),
+        url("./page3.png");
+
+    background-repeat:
+        no-repeat,
+        repeat;
+
+    background-size:
+        100% auto,
+        150px 150px;
+
+    background-position:
+        center top,
+        left top;
+}
+
+
+body.page4 {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    background-image: url("./image4.png");
+    background-repeat: repeat-y;
+    background-position: center top;
+    background-size: 100% auto;
+}
+
+
+
+
+
+
+
+
+
+body.page5 {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("./image5.png");
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: repeat-y;
+
+    overflow-x: hidden;
+}
+
+
+@media screen and (max-width: 600px) {
+    body.page5 {
+        background-size: 100% auto;
+    }
+}
+
+
+
+
+
+
+@media (orientation: portrait) {
+
+    body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    .gallery {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 100%;
+        max-width: none;
+        height: auto;
+        min-height: 100vh;
+
+        padding: 20px 0;
+        box-sizing: border-box;
+
+        background-image: url("./back.png");
+        background-size: 100% auto;
+        background-position: center top;
+        background-repeat: repeat-y;
+    }
+
+
+    .gallery > .background {
+        display: none;
+    }
+
+
+    .gallery .frame1,
+    .gallery .frame2,
+    .gallery .frame3,
+    .gallery .frame4,
+    .gallery .frame5 {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        display: block;
+        width: 88%;
+        max-width: 600px;
+        height: auto;
+
+        margin: 20px auto;
+        transform: none;
+        flex-shrink: 0;
+    }
+
+
+    .gallery .frame1 img,
+    .gallery .frame2 img,
+    .gallery .frame3 img,
+    .gallery .frame4 img,
+    .gallery .frame5 img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
